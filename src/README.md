@@ -104,8 +104,10 @@ docker compose exec app php artisan route:list
 
 
 ## различные команды
-docker compose up -d --build   
+docker compose up -d --build  
+
 git init
+
 git remote add origin https://github.com/avtorpc/cripto_laravel.git
 echo "/vendor/
 /node_modules/
@@ -118,4 +120,10 @@ Homestead.yaml
 Homestead.json
 npm-debug.log
 yarn-error.log" > .gitignore
+
+git branch -M master
+
+git commit -m "Initial commit"
+
+git push -u origin master
 
