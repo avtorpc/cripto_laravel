@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/.env
+/.idea/
+/storage/*.key
+/public/hot
+/public/storage
+Homestead.yaml
+Homestead.json
+npm-debug.log
+yarn-error.log
